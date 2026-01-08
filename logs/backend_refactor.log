@@ -1,0 +1,23 @@
+2026/01/08 13:33:44 ✅ Redis 连接成功
+[GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health                   --> main.setupRoutes.func1 (4 handlers)
+[GIN-debug] POST   /api/init                 --> main.handleInit (4 handlers)
+[GIN-debug] POST   /api/fingerprint/generate --> safe-backend/handler.(*FingerprintHandler).GenerateFingerprint-fm (4 handlers)
+[GIN-debug] GET    /api/fingerprint/:fingerprint --> safe-backend/handler.(*FingerprintHandler).GetFingerprint-fm (4 handlers)
+[GIN-debug] POST   /api/v4/feed              --> main.handleFeed (5 handlers)
+2026/01/08 13:33:44 🚀 服务器启动在 http://localhost:8080
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :8080
+[GIN] 2026/01/08 - 13:33:52 | 200 |   50.059016ms |             ::1 | POST     "/api/fingerprint/generate"
+[GIN] 2026/01/08 - 13:34:08 | 200 |   56.358803ms |             ::1 | POST     "/api/fingerprint/generate"
+[GIN] 2026/01/08 - 13:34:26 | 200 |   70.031602ms |             ::1 | POST     "/api/fingerprint/generate"
+[GIN] 2026/01/08 - 13:34:38 | 200 |   85.433808ms |             ::1 | POST     "/api/fingerprint/generate"
+[GIN] 2026/01/08 - 13:34:42 | 200 |   35.963244ms |             ::1 | POST     "/api/fingerprint/generate"
+[GIN] 2026/01/08 - 13:35:58 | 200 |   18.166875ms |             ::1 | POST     "/api/fingerprint/generate"
+[GIN] 2026/01/08 - 13:37:58 | 200 |  649.086062ms |             ::1 | POST     "/api/fingerprint/generate"

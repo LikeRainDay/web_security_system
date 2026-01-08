@@ -1,0 +1,35 @@
+{
+    "name": "@safe/security-sdk",
+    "version": "1.0.0",
+    "description": "Framework-agnostic web security SDK with behavior tracking and WebAssembly encryption",
+    "main": "dist/index.js",
+    "module": "dist/index.esm.js",
+    "types": "dist/index.d.ts",
+    "files": [
+        "dist",
+        "src"
+    ],
+    "scripts": {
+        "build": "rollup -c",
+        "dev": "rollup -c -w",
+        "test": "jest"
+    },
+    "keywords": [
+        "security",
+        "fingerprint",
+        "behavior-tracking",
+        "webassembly",
+        "anti-bot"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "@fingerprintjs/fingerprintjs": "^4.5.1"
+    },
+    "devDependencies": {
+        "@rollup/plugin-commonjs": "^28.0.2",
+        "@rollup/plugin-node-resolve": "^15.3.0",
+        "rollup": "^4.29.1"
+    },
+    "peerDependencies": {}
+}

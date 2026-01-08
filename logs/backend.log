@@ -1,0 +1,246 @@
+2026/01/08 14:54:20 ✅ Redis 连接成功
+[GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health                   --> main.setupRoutes.func1 (4 handlers)
+[GIN-debug] POST   /api/init                 --> main.handleInit (4 handlers)
+[GIN-debug] POST   /api/fingerprint/generate --> safe-backend/handler.(*FingerprintHandler).GenerateFingerprint-fm (4 handlers)
+[GIN-debug] GET    /api/fingerprint/:fingerprint --> safe-backend/handler.(*FingerprintHandler).GetFingerprint-fm (4 handlers)
+[GIN-debug] POST   /api/v4/feed              --> main.handleFeed (5 handlers)
+2026/01/08 14:54:20 🚀 服务器启动在 http://localhost:8080
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :8080
+[GIN] 2026/01/08 - 14:54:23 | 200 |   15.553137ms |             ::1 | POST     "/api/fingerprint/generate"
+[GIN] 2026/01/08 - 14:54:25 | 204 |      21.523µs |             ::1 | OPTIONS  "/api/v4/feed"
+2026/01/08 14:54:25 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855265617|392039f9-ba51-4105-a3c6-7f26908ebe1c|/api/v4/feed
+2026/01/08 14:54:25 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:54:25 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:54:25 | 200 |   53.292479ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:32 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855272031|595c6f9f-476b-4882-a640-59eb2623e0e8|/api/v4/feed
+[GIN] 2026/01/08 - 14:54:32 | 403 |   26.704036ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:33 [BehaviorCheck] Request from SDK v1.0.0
+2026/01/08 14:54:33 [BehaviorCheck] Nonce already used: 595c6f9f-476b-4882-a640-59eb2623e0e8 (replay attack detected)
+[GIN] 2026/01/08 - 14:54:33 | 403 |   15.675626ms |             ::1 | POST     "/api/v4/feed"
+[GIN] 2026/01/08 - 14:54:34 | 204 |        7.74µs |             ::1 | OPTIONS  "/api/v4/feed"
+2026/01/08 14:54:34 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855274499|d9884abe-5c34-4744-a95c-bf10df15cdd0|/api/v4/feed
+2026/01/08 14:54:34 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:54:34 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:54:34 | 200 |   49.836801ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:35 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855275116|0ecd6a9a-5dde-4182-b648-7eecbb230b17|/api/v4/feed
+2026/01/08 14:54:35 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:54:35 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:54:35 | 200 |   45.043881ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:35 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855275265|d6149810-49af-47cc-afd3-e412bfe58fe1|/api/v4/feed
+2026/01/08 14:54:35 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:54:35 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:54:35 | 200 |   56.785873ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:35 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855275749|9b6c5293-cf52-4f1e-abdb-db9cb2c748e7|/api/v4/feed
+2026/01/08 14:54:35 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:54:35 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:54:35 | 200 |   51.324853ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:36 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855276016|d3710117-2f1a-419b-a72a-8b4ef41c2508|/api/v4/feed
+2026/01/08 14:54:36 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:54:36 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:54:36 | 200 |   54.044923ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:36 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855276199|fb7e37d3-1c81-494c-81b3-28b7fd8e3d82|/api/v4/feed
+2026/01/08 14:54:36 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:54:36 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:54:36 | 200 |    51.54716ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:36 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855276382|9a883906-5c62-494d-8e05-80b4ee59a549|/api/v4/feed
+2026/01/08 14:54:36 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:54:36 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:54:36 | 200 |   43.905728ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:36 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855276648|89faa351-3817-4111-acdf-299cdb931295|/api/v4/feed
+[GIN] 2026/01/08 - 14:54:36 | 403 |   17.507748ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:36 [BehaviorCheck] Request from SDK v1.0.0
+2026/01/08 14:54:36 [BehaviorCheck] Nonce already used: 89faa351-3817-4111-acdf-299cdb931295 (replay attack detected)
+[GIN] 2026/01/08 - 14:54:36 | 403 |   10.054317ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:37 [BehaviorCheck] Request from SDK v1.0.0
+2026/01/08 14:54:37 [BehaviorCheck] Nonce already used: 89faa351-3817-4111-acdf-299cdb931295 (replay attack detected)
+[GIN] 2026/01/08 - 14:54:37 | 403 |    11.91974ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:38 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855278399|4c28a1b1-823f-4746-ab23-a41e60e9b577|/api/v4/feed
+2026/01/08 14:54:38 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:54:38 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:54:38 | 200 |    50.62104ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:38 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855278983|c9b1772b-8ecf-4430-aac3-d0aa08c02aa6|/api/v4/feed
+2026/01/08 14:54:39 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:54:39 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:54:39 | 200 |   66.938134ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:39 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855279300|f1efe04f-3d60-4016-ae73-06cba862d8aa|/api/v4/feed
+2026/01/08 14:54:39 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:54:39 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:54:39 | 200 |   50.953456ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:43 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855283431|f7754b37-864b-453a-971b-309b0e7a791f|/api/v4/feed
+[GIN] 2026/01/08 - 14:54:43 | 403 |   29.519379ms |             ::1 | POST     "/api/v4/feed"
+[GIN] 2026/01/08 - 14:54:43 | 204 |       7.172µs |             ::1 | OPTIONS  "/api/v4/feed"
+2026/01/08 14:54:43 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855283849|4eec803d-2fec-4a54-bcd1-3635a429369d|/api/v4/feed
+2026/01/08 14:54:43 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:54:43 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:54:43 | 200 |   61.614718ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:44 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855284016|3d733992-fb5b-4e43-b33f-0f79ac180752|/api/v4/feed
+2026/01/08 14:54:44 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:54:44 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:54:44 | 200 |   64.855743ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:44 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855284199|79ee40b1-8419-4cc1-832a-a7b16d133d9f|/api/v4/feed
+2026/01/08 14:54:44 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:54:44 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:54:44 | 200 |   51.279074ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:44 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855284564|256023d6-474e-4eec-9c87-c19161098450|/api/v4/feed
+[GIN] 2026/01/08 - 14:54:44 | 403 |   34.785326ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:45 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855285249|83d4297d-2a34-42f2-b94d-83f4308820e8|/api/v4/feed
+2026/01/08 14:54:45 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:54:45 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:54:45 | 200 |   51.093231ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:45 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855285433|afb18971-9693-4854-a0cd-187968ab3c7f|/api/v4/feed
+2026/01/08 14:54:45 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:54:45 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:54:45 | 200 |    44.00204ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:45 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855285850|42acb515-10ad-4045-91e3-b2e756af16f4|/api/v4/feed
+2026/01/08 14:54:45 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:54:45 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:54:45 | 200 |   60.092374ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:46 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855286133|6f48699c-3597-4693-bcdd-d0e3decd2eaf|/api/v4/feed
+2026/01/08 14:54:46 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:54:46 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:54:46 | 200 |   43.300639ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:46 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855286549|bff3d3d2-ab33-4fcc-aed3-3bd061b5cb2b|/api/v4/feed
+2026/01/08 14:54:46 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:54:46 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:54:46 | 200 |   60.180928ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:47 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855286999|2b4a2229-ab67-479a-831b-292b32ed6a1d|/api/v4/feed
+2026/01/08 14:54:47 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:54:47 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:54:47 | 200 |   51.000034ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:51 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855291381|ed56acde-45d7-4a4e-a3cb-d0e0454e8c78|/api/v4/feed
+[GIN] 2026/01/08 - 14:54:51 | 403 |   26.409191ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:51 [BehaviorCheck] Request from SDK v1.0.0
+2026/01/08 14:54:51 [BehaviorCheck] Nonce already used: ed56acde-45d7-4a4e-a3cb-d0e0454e8c78 (replay attack detected)
+[GIN] 2026/01/08 - 14:54:51 | 403 |    9.296734ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:52 [BehaviorCheck] Request from SDK v1.0.0
+2026/01/08 14:54:52 [BehaviorCheck] Nonce already used: ed56acde-45d7-4a4e-a3cb-d0e0454e8c78 (replay attack detected)
+[GIN] 2026/01/08 - 14:54:52 | 403 |    18.86382ms |             ::1 | POST     "/api/v4/feed"
+[GIN] 2026/01/08 - 14:54:59 | 204 |       9.573µs |             ::1 | OPTIONS  "/api/v4/feed"
+2026/01/08 14:54:59 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855299167|35fe4214-ba40-4443-8f8f-391637b8fce9|/api/v4/feed
+2026/01/08 14:54:59 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:54:59 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:54:59 | 200 |   83.046381ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:54:59 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855299350|bbd22227-ff17-4c92-8d09-b0eef100696c|/api/v4/feed
+2026/01/08 14:54:59 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:54:59 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:54:59 | 200 |   51.491779ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:55:17 [BehaviorCheck] Request from SDK v1.0.0
+2026/01/08 14:55:17 [BehaviorCheck] Nonce already used: bbd22227-ff17-4c92-8d09-b0eef100696c (replay attack detected)
+[GIN] 2026/01/08 - 14:55:17 | 403 |   23.389471ms |             ::1 | POST     "/api/v4/feed"
+[GIN] 2026/01/08 - 14:55:39 | 204 |       7.267µs |             ::1 | OPTIONS  "/api/v4/feed"
+2026/01/08 14:55:39 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855339469|c28832e6-0973-42e3-8831-0cd52cd58a2d|/api/v4/feed
+2026/01/08 14:55:39 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:55:39 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:55:39 | 200 |   82.437671ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:55:39 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855339652|50f9c234-086d-4f76-acdc-07c6abe9d94d|/api/v4/feed
+2026/01/08 14:55:39 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:55:39 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:55:39 | 200 |    69.60885ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:55:39 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855339852|89afead9-c13a-4e73-a893-2e0997108976|/api/v4/feed
+2026/01/08 14:55:39 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:55:39 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:55:39 | 200 |   99.807635ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:55:40 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855340169|a5992cbc-9824-4f27-bb2b-f604229d2893|/api/v4/feed
+2026/01/08 14:55:40 [BehaviorCheck] ✅ Request verified: fp=58bca6073769ef7a1432721b8a77b2ca, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:55:40 📊 Feed 请求: fingerprint=58bca6073769ef7a1432721b8a77b2ca, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:55:40 | 200 |   57.227378ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:56:06 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|59e62fdf-ea05-4b61-b669-c8c6da71d9b4|1767855366302|a8fca107-1d88-4236-a744-789d52f27079|/api/v4/feed
+[GIN] 2026/01/08 - 14:56:06 | 403 |  111.093115ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:56:06 [BehaviorCheck] Request from SDK v1.0.0
+2026/01/08 14:56:06 [BehaviorCheck] Nonce already used: a8fca107-1d88-4236-a744-789d52f27079 (replay attack detected)
+[GIN] 2026/01/08 - 14:56:06 | 403 |   21.166901ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:56:06 [BehaviorCheck] Request from SDK v1.0.0
+2026/01/08 14:56:06 [BehaviorCheck] Nonce already used: a8fca107-1d88-4236-a744-789d52f27079 (replay attack detected)
+[GIN] 2026/01/08 - 14:56:06 | 403 |   25.720897ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:56:07 [BehaviorCheck] Request from SDK v1.0.0
+2026/01/08 14:56:07 [BehaviorCheck] Nonce already used: a8fca107-1d88-4236-a744-789d52f27079 (replay attack detected)
+[GIN] 2026/01/08 - 14:56:07 | 403 |   27.981832ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:56:07 [BehaviorCheck] Request from SDK v1.0.0
+2026/01/08 14:56:07 [BehaviorCheck] Nonce already used: a8fca107-1d88-4236-a744-789d52f27079 (replay attack detected)
+[GIN] 2026/01/08 - 14:56:07 | 403 |   10.933814ms |             ::1 | POST     "/api/v4/feed"
+[GIN] 2026/01/08 - 14:56:07 | 403 |      26.337µs |             ::1 | POST     "/api/v4/feed"
+[GIN] 2026/01/08 - 14:56:07 | 403 |      25.859µs |             ::1 | POST     "/api/v4/feed"
+[GIN] 2026/01/08 - 14:56:08 | 403 |      26.467µs |             ::1 | POST     "/api/v4/feed"
+[GIN] 2026/01/08 - 14:56:09 | 200 |     22.5974ms |             ::1 | POST     "/api/fingerprint/generate"
+[GIN] 2026/01/08 - 14:56:10 | 204 |       7.123µs |             ::1 | OPTIONS  "/api/v4/feed"
+2026/01/08 14:56:10 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|962b35e7-e84a-45fa-b786-08c8d5af8562|1767855370206|6517ddff-d594-4646-ba45-22e40c672fb3|/api/v4/feed
+2026/01/08 14:56:10 [BehaviorCheck] ✅ Request verified: fp=b907390f1f9c1820c95e98a747f19397, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:56:10 📊 Feed 请求: fingerprint=b907390f1f9c1820c95e98a747f19397, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:56:10 | 200 |  116.721246ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:56:10 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|962b35e7-e84a-45fa-b786-08c8d5af8562|1767855370353|d9e2e291-680c-4e06-9e82-a2e80d98c558|/api/v4/feed
+2026/01/08 14:56:10 [BehaviorCheck] ✅ Request verified: fp=b907390f1f9c1820c95e98a747f19397, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:56:10 📊 Feed 请求: fingerprint=b907390f1f9c1820c95e98a747f19397, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:56:10 | 200 |   81.735205ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:56:12 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|962b35e7-e84a-45fa-b786-08c8d5af8562|1767855372154|f65a4463-5cc4-4a66-981c-6a7dcf0d9074|/api/v4/feed
+2026/01/08 14:56:12 [BehaviorCheck] ✅ Request verified: fp=b907390f1f9c1820c95e98a747f19397, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:56:12 📊 Feed 请求: fingerprint=b907390f1f9c1820c95e98a747f19397, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:56:12 | 200 |   67.410192ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:56:12 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|962b35e7-e84a-45fa-b786-08c8d5af8562|1767855372337|d94d304d-a6ce-4959-b821-1a0768d1f270|/api/v4/feed
+2026/01/08 14:56:12 [BehaviorCheck] ✅ Request verified: fp=b907390f1f9c1820c95e98a747f19397, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:56:12 📊 Feed 请求: fingerprint=b907390f1f9c1820c95e98a747f19397, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:56:12 | 200 |   78.981226ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:56:12 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|962b35e7-e84a-45fa-b786-08c8d5af8562|1767855372503|2c92b92b-fb2d-4740-b1b0-e4982ca80a6b|/api/v4/feed
+2026/01/08 14:56:12 [BehaviorCheck] ✅ Request verified: fp=b907390f1f9c1820c95e98a747f19397, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:56:12 📊 Feed 请求: fingerprint=b907390f1f9c1820c95e98a747f19397, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:56:12 | 200 |   59.807242ms |             ::1 | POST     "/api/v4/feed"
+2026/01/08 14:56:12 [BehaviorCheck] Request from SDK v1.0.0
+Backend SignBehavior PlainText: 0|962b35e7-e84a-45fa-b786-08c8d5af8562|1767855372670|698232d4-1c19-4fd3-bec6-261c19515d60|/api/v4/feed
+2026/01/08 14:56:12 [BehaviorCheck] ✅ Request verified: fp=b907390f1f9c1820c95e98a747f19397, seq=0, risk={Score:0 Risk:low Allowed:true Reason:[]}
+2026/01/08 14:56:12 📊 Feed 请求: fingerprint=b907390f1f9c1820c95e98a747f19397, risk={Score:0 Risk:low Allowed:true Reason:[]}
+[GIN] 2026/01/08 - 14:56:12 | 200 |    59.34858ms |             ::1 | POST     "/api/v4/feed"
+[GIN] 2026/01/08 - 14:56:29 | 200 |   28.694045ms |             ::1 | POST     "/api/fingerprint/generate"
+[GIN] 2026/01/08 - 14:56:30 | 200 |   19.595675ms |             ::1 | POST     "/api/fingerprint/generate"
+[GIN] 2026/01/08 - 14:56:31 | 200 |   25.898671ms |             ::1 | POST     "/api/fingerprint/generate"
+[GIN] 2026/01/08 - 14:56:34 | 200 |   40.932939ms |             ::1 | POST     "/api/fingerprint/generate"
+[GIN] 2026/01/08 - 14:56:38 | 200 |   25.448055ms |             ::1 | POST     "/api/fingerprint/generate"
+[GIN] 2026/01/08 - 14:57:12 | 200 |   18.932561ms |             ::1 | POST     "/api/fingerprint/generate"
+[GIN] 2026/01/08 - 14:57:14 | 200 |    8.575574ms |             ::1 | POST     "/api/fingerprint/generate"
+[GIN] 2026/01/08 - 14:57:15 | 200 |   55.560984ms |             ::1 | POST     "/api/fingerprint/generate"
+[GIN] 2026/01/08 - 14:57:15 | 200 |   12.570547ms |             ::1 | POST     "/api/fingerprint/generate"
+[GIN] 2026/01/08 - 14:57:16 | 200 |   11.306697ms |             ::1 | POST     "/api/fingerprint/generate"
+[GIN] 2026/01/08 - 14:57:23 | 200 |   26.560594ms |             ::1 | POST     "/api/fingerprint/generate"

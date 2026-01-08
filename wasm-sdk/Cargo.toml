@@ -1,0 +1,25 @@
+[package]
+name = "behavior-sdk"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+wasm-bindgen = "0.2"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+hex = "0.4"
+getrandom = { version = "0.2", features = ["js"] }
+js-sys = "0.3"
+
+[profile.release]
+opt-level = "z"     # 优化体积
+lto = true          # 链接时优化
+codegen-units = 1   # 单一编译单元
+strip = true        # 移除符号信息
+
+[package.metadata.wasm-pack.profile.release]
+wasm-opt = false    # 禁用 wasm-pack 的自动优化，我们手动优化
